@@ -1,4 +1,6 @@
-.h1 A title
+# A title
 
 Here comes some text
-.h2 Another level 
+## Another level and link to [GE.CH](http://ge.ch)
+
+### h3 here ... ?
